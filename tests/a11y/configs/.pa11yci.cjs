@@ -1,0 +1,9 @@
+module.exports = {
+  defaults: {
+    standard: 'WCAG2AA',
+    runners: ['axe', 'htmlcs'],
+    timeout: 30000,
+    chromeLaunchConfig: { args: ['--no-sandbox', '--disable-setuid-sandbox'] },
+  },
+  urls: ['http://127.0.0.1:8000/'],
+};

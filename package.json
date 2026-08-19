@@ -1,0 +1,22 @@
+{
+  "name": "salvation-tattoo-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "lint:html": "html-validate index.html",
+    "lint:css": "stylelint styles.css",
+    "format:check": "prettier --check index.html styles.css script.js README.md",
+    "lint": "npm run lint:html && npm run lint:css && npm run format:check",
+    "a11y": "node tests/a11y/scripts/run-a11y.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "latest",
+    "@playwright/test": "latest",
+    "html-validate": "latest",
+    "pa11y-ci": "^3.1.0",
+    "prettier": "latest",
+    "stylelint": "latest",
+    "stylelint-config-standard": "latest"
+  }
+}
