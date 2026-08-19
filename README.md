@@ -77,8 +77,8 @@ replaces the current site:
   before launch.
 - Image rights: images were sourced only from the business’s existing public website for a proposed redesign. Confirm
   permission and replace with owner-supplied masters where possible.
-- Custom domain: `www.salvationtattoostudio.com` is configured in `CNAME` and all canonical/social files. Coordinate DNS
-  and Wix cutover before deploying.
+- Custom domain: no `CNAME` is currently deployed. Add `www.salvationtattoostudio.com` only when the DNS and Wix
+  cutover are ready; canonical and social metadata already use the intended production URL.
 - Contact flow: this static site sends visitors to artist-specific booking destinations or the studio phone; it does not
   submit a contact form.
 

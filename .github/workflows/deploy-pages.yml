@@ -28,7 +28,7 @@ jobs:
       - name: Assemble public site
         run: |
           mkdir _site
-          cp index.html styles.css script.js robots.txt llms.txt sitemap.xml CNAME .nojekyll _site/
+          cp index.html styles.css script.js robots.txt llms.txt sitemap.xml .nojekyll _site/
           cp -R images _site/images
       - uses: actions/upload-pages-artifact@v3
         with:
